@@ -1,0 +1,15 @@
+{
+  "name": "tech-opportunity-hub",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node --check worker/index.js",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "build:pages": "node scripts/build-pages.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
