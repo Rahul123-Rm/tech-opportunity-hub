@@ -17,4 +17,6 @@ if(page.includes("fetch('/api/openings?"))throw new Error("Page still requires s
 await fs.mkdir(new URL("../docs/",import.meta.url),{recursive:true});
 await fs.writeFile(new URL("../docs/index.html",import.meta.url),page);
 await fs.writeFile(new URL("../docs/.nojekyll",import.meta.url),"");
-console.log("Built GitHub Pages HTML, using direct browser-compatible job APIs.");
+await fs.writeFile(new URL("../index.html",import.meta.url),page);
+await fs.writeFile(new URL("../.nojekyll",import.meta.url),"");
+console.log("Built GitHub Pages HTML for both root and /docs, using direct browser-compatible job APIs.");
